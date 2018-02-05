@@ -20,3 +20,8 @@ REMOTE_PRODUCTION_DOMAIN=
 `TELEGRAM_BOT_TOKEN =`
 #### optional: token api for telegram bot charID
 `TELEGRAM_CHAT_ID = `
+
+
+#### optional: for stand-alone version which all exchanges into the json file name path with the format [sample](https://github.com/ccxt/ccxt/blob/master/keys.json).
+`ST_KEYS_PATH=`
+
