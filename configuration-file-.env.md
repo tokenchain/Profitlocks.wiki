@@ -22,6 +22,6 @@ REMOTE_PRODUCTION_DOMAIN=
 `TELEGRAM_CHAT_ID = `
 
 
-#### optional: for stand-alone version which all exchanges into the json file name path with the format [sample](https://github.com/ccxt/ccxt/blob/master/keys.json).
+#### optional: for stand-alone version, all exchanges access keys stores into the json file and the path is showing at this configuration path. The file format is recommended at this [sample](https://github.com/ccxt/ccxt/blob/master/keys.json).
 `ST_KEYS_PATH=`
 
