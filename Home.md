@@ -11,3 +11,4 @@ open the environment .env and put them into the folder with the given configurat
 
 ### send tips:
 BTC: 1Q4NRi9bQwHYUiwhSiNqZd4QU9RLZFRFdj
+NEO: AHMT84b5vUCHdh9NzpVvBWubmAbMsproG5
