@@ -14,6 +14,7 @@ RETRIES=4
 #### requires: the bot type, type-a | type-t
 * type-a : Cross Exchange Arbitrages 
 * type-t : Triangular or Exchange Arbitrages 
+
 TYPE=
 #### optional: token api for telegram bot token
 TELEGRAM_BOT_TOKEN =
