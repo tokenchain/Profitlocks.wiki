@@ -3,7 +3,10 @@
 USE THE SOFTWARE AT YOUR OWN RISK. YOU ARE RESPONSIBLE FOR YOUR OWN MONEY. THE AUTHOR HAS NO RESPONSIBILITY FOR YOUR TRADING RESULTS.
 
 The objective of this Privacy Policy is to set out in an accountable and transparent way the manner in which ProfitLocks collects and uses your Personal Information.
-1.Collecting Personal Information: If you wish to transact on and use the Site, ProfitLocks will collect information about you, including Personal Information. The Personal Information most often collected and maintained in a customer file includes, but is not limited to, name, address for service, government identification, and banking information.
+
+1.Collecting Personal Information: 
+
+If you wish to transact on and use the Site, ProfitLocks will collect information about you, including Personal Information. The Personal Information most often collected and maintained in a customer file includes, but is not limited to, name, address for service, government identification, and banking information.
 
 Personal Information is collected in order to:
 
