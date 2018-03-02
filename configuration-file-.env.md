@@ -1,4 +1,4 @@
-
+Please create an empty file and rename into `application.properties` and fill in the data listed as below.
 ## Environment file configurations
 
 requires: the database connector url to hold all your trading data - it is configurated to be a postgres db
