@@ -1,6 +1,6 @@
 Welcome to the profitlocks wiki!
 
-- Registration Account
+- Registration of a Bot Owner Account
 - Add API keys and store in your wallets
 - Download VPS program
 - Installation and setups
