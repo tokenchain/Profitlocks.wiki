@@ -46,5 +46,9 @@ Consider to be the trigger when the profit percentage reached to a profitable th
 
 `PROFIT_SUM`
 
+Testing Mode ONLY. You can set 1 to activate real trade or set to 0 for testing mode.
+
+`TEST_ONLY=1`
+
 The database connection schema to your trading data db (optional)
 `DB_POSTGRES=`
