@@ -27,15 +27,13 @@ The bot type, type-a | type-t. and this is a required field.
 
 `TYPE=`
 
-Token api for telegram bot token (optional)
+Token api for telegram bot token (optional) `TELEGRAM_BOT_TOKEN`
 
-`TELEGRAM_BOT_TOKEN =`
+Token api for telegram bot charID (optional) `TELEGRAM_CHAT_ID`
 
-Token api for telegram bot charID (optional)
+The symbols that will be considered into the trading pair. Please using `,` separate different symbols. `EXPOUSURE_SYMBOLS`
 
-`TELEGRAM_CHAT_ID = `
-
-
+The base currency that will be used hedging against another currency for the final settlement in balance. Please using `,` separate different symbols. `BASE_HEDGE`
 
 The database connection schema to your trading data db (optional)
 `DB_POSTGRES=`
