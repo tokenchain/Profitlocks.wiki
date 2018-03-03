@@ -35,5 +35,7 @@ The symbols that will be considered into the trading pair. Please using `,` sepa
 
 The base currency that will be used hedging against another currency for the final settlement in balance. Please using `,` separate different symbols. `BASE_HEDGE`
 
+Consider to be the trigger when the profit percentage reached to 
+
 The database connection schema to your trading data db (optional)
 `DB_POSTGRES=`
