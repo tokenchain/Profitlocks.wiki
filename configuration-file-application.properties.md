@@ -29,22 +29,26 @@ The bot type, type-a | type-t. and this is a required field.
 
 Token api for telegram bot token (optional) 
 
-`TELEGRAM_BOT_TOKEN`
+`TELEGRAM_BOT_TOKEN=`
 
 Token api for telegram bot charID (optional) 
 
-`TELEGRAM_CHAT_ID`
+`TELEGRAM_CHAT_ID=`
 
 The symbols that will be considered into the trading pair. Please using `,` separate different symbols. 
-`EXPOUSURE_SYMBOLS`
+`EXPOUSURE_SYMBOLS=`
 
 The base currency that will be used hedging against another currency for the final settlement in balance. Please using `,` separate different symbols. 
 
-`BASE_HEDGE`
+`BASE_HEDGE=`
+
+The special reporting rate for heartbeat, please set the range between [10000-999999]
+
+`HEARTBEATRATE=`
 
 Consider to be the trigger when the profit percentage reached to a profitable threshold. This is the profit that consider taken all other cost off during the trading process. 
 
-`PROFIT_SUM`
+`PROFIT_SUM=`
 
 Testing Mode ONLY. You can set 1 to activate real trade or set to 0 for testing mode.
 
