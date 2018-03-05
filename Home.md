@@ -4,7 +4,7 @@ Welcome to the Profitlocks wiki!
 - Registration of a Bot Owner Account
 - Add API keys and store in your wallets
 - Download VPS program
-- [Installation](https://github.com/tokenchain/profitlocks/wiki/Installation) and setups
+- [Installation](https://github.com/tokenchain/profitlocks/wiki/Installation) and [setups](https://github.com/tokenchain/profitlocks/wiki/configuration-file-application.properties)
 - Make your own trading strategy under your operations
 - Share experience and flows of incoming from trading arbi.
 - All user will enter the agreement terms when start using this software see [terms](https://github.com/tokenchain/profitlocks/wiki/Terms-and-Conditions)
