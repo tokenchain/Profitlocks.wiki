@@ -1,4 +1,5 @@
 ![ProfCoks](https://user-images.githubusercontent.com/629338/36960338-93be8f56-2081-11e8-9588-114d8b34c145.png)
+
 Welcome to the Profitlocks wiki!
 
 - Registration of a Bot Owner Account
