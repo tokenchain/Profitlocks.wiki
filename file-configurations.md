@@ -3,7 +3,7 @@ Please create an empty file and rename into `application.properties` and fill in
  
 `ACCOUNT_USER` - User login email id and this is a required field. The information can be retrieved from your account profile.
  
-`SCRET_CCX_SALT_KEY`- The secret passphrase for the api key connector has to be 32 characters uppercase A-Z and number 0-9. This information can be retrieved on your account profile under API tab.
+`SCRET_CCX_SALT_KEY` - The secret passphrase for the api key connector has to be 32 characters uppercase A-Z and number 0-9. This information can be retrieved on your account profile under API tab.
  
 `REMOTE_PRODUCTION_DOMAIN` - The domain name of this bot if it has one. 
  
@@ -11,7 +11,7 @@ Please create an empty file and rename into `application.properties` and fill in
 
 `RETRIES=4` - The retry times when it fails to make connection to api server and this is a required field. Default is 4
  
- `TYPE=`- The bot type, type-a | type-t. and this is a required field. 
+ `TYPE` - The bot type, type-a | type-t. and this is a required field. 
  * type-a : Cross Exchange Arbitrages 
  * type-t : Triangular or Exchange Arbitrages 
  
