@@ -1,36 +1,59 @@
+Please create an empty file and rename into `application.properties` and fill in the data listed as below.
+ ## Environment file configurations
+ 
+ User login email id and this is a required field. The information can be retrieved from your account profile.
+ 
+ `ACCOUNT_USER=`
+ 
+ The secret passphrase for the api key connector has to be 32 characters uppercase A-Z and number 0-9. This information can be retrieved on your account profile under API tab.
+ 
+ `SCRET_CCX_SALT_KEY=`
+ 
+ The domain name of this bot if it has one. 
+ 
+ `REMOTE_PRODUCTION_DOMAIN=`
+ 
+ The bot ID name as the ID revealed from your profile account. Only one number can be chosen. For example: `GROUPID=55`
+ 
+ `GROUPID=`
+ 
+ The retry times when it fails to make connection to api server and this is a required field. Default is 4
+ 
+ `RETRIES=4`
+ 
+ The bot type, type-a | type-t. and this is a required field. 
+ * type-a : Cross Exchange Arbitrages 
+ * type-t : Triangular or Exchange Arbitrages 
+ 
+ `TYPE=`
+ 
+ Token api for telegram bot token (optional) 
+ 
+`TELEGRAM_BOT_TOKEN=`
+ 
+ Token api for telegram bot charID (optional) 
+ 
+`TELEGRAM_CHAT_ID=`
+ 
+ The symbols that will be considered into the trading pair. Please using `,` separate different symbols. 
 
-##requires: the secret pass phrase for the api key connector has to be 32 characters uppercase A-Z and number 0-9
+`EXPOUSURE_SYMBOLS=`
+ 
+ The base currency that will be used hedging against another currency for the final settlement in balance. Please using `,` separate different symbols. 
+ 
+`BASE_HEDGE=`
 
-SCRET_CCX_SALT_KEY=
+The special reporting rate for heartbeat, please set the range between [10000-999999]
 
-##optional: the domain name of this bot if it has one
-
-REMOTE_PRODUCTION_DOMAIN=
-
-##optional: the bot ID name as the ID number between the range of [299 - 999]
-
-GROUPID=
-
-##optional: the retry times when it fails to make connection to api server
-
-RETRIES=4
-
-## requires: the bot type, type-a | type-t
-
-TYPE=
-
-## optional: token api for telegram bot token
-
-TELEGRAM_BOT_TOKEN =
-
-## optional: token api for telegram bot charID
-
-TELEGRAM_CHAT_ID =
-
-#user login email id
-
-ACCOUNT_USER=
-
-PROFIT_SUM=50.0
-BASE_HEDGE=
-EXPOUSURE_SYMBOLS=
+`HEARTBEATRATE=`
+ 
+ Consider to be the trigger when the profit percentage reached to a profitable threshold. This is the profit that consider taken all other cost off during the trading process. 
+ 
+`PROFIT_SUM=`
+ 
+ Testing Mode ONLY. You can set 1 to activate real trade or set to 0 for testing mode.
+ 
+ `TEST_ONLY=1`
+ 
+ The database connection schema to your trading data db (optional)
+ `DB_POSTGRES=`
