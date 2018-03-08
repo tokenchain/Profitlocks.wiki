@@ -7,9 +7,9 @@ Please create an empty file and rename into `application.properties` and fill in
  
 `REMOTE_PRODUCTION_DOMAIN` - The domain name of this bot if it has one. 
  
-`GROUPID=` - The bot ID name as the ID revealed from your profile account. Only one number can be chosen. For example: `GROUPID=55`
+`GROUPID` - The bot ID name as the ID revealed from your profile account. Only one number can be chosen. For example: `GROUPID=55`
 
-`RETRIES=4`- The retry times when it fails to make connection to api server and this is a required field. Default is 4
+`RETRIES=4` - The retry times when it fails to make connection to api server and this is a required field. Default is 4
  
  `TYPE=`- The bot type, type-a | type-t. and this is a required field. 
  * type-a : Cross Exchange Arbitrages 
