@@ -39,7 +39,7 @@ Personal Information and other data may be exported outside of the jurisdiction 
 
 4.Accessing Your Personal Information: You may access and verify your Personal Information held by ProfitLocks by submitting a written request to: 
 
-General Counsel, iFinex Inc., 17F-1, No. 266, Sec. 1, Wenhua Rd., Banqiao Dist., New Taipei City 22041, Taiwan (Republic of China).
+General Counsel, profitlocks Inc., 17F-1, No. 266, Sec. 1, Wenhua Rd., Banqiao Dist., New Taipei City 22041, Taiwan (Republic of China).
 
 5. Protecting Your Personal Information: This Privacy Policy and the use of your Personal Information only applies to the information you provide. You are cautioned that if you disclose Personal Information or personally sensitive data through use of the Internet, such as through chat rooms, communities, bulletin boards, or other public online forums, this information may be collected and used by other persons or companies over which ProfitLocks has no control. It is your responsibility to review the privacy statements, policies, terms, and conditions of any person or company to whom you choose to link or with whom you choose to contract. ProfitLocks is not responsible for the privacy statements, policies, terms, conditions, or other content of any website not owned or managed by ProfitLocks.
 
