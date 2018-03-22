@@ -29,7 +29,7 @@ Please create an empty file and rename into `application.properties` and fill in
 
 `LIMITED_EXCHANGES` - You can limit the list of exchanges for trading purposes.
  
-`TEST_ONLY=1` - Testing Mode ONLY. You can set 1 to activate real trade or set to 0 for testing mode.
+`TEST_ONLY=1` - Testing Mode ONLY. You can set 1 to activate real trade or set to 0 for testing mode. TEST_ONLY by default is set to true or 1 when there is no mentioning about this configuration. However, you can set this to 0 if you need that to run right after the status is switched to online.  This config also allow to be change in tg for further control.
  
  The database connection schema to your trading data db (optional)
  `DB_POSTGRES=`
