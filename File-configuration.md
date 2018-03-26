@@ -24,7 +24,8 @@ Please create an empty file and rename into `application.properties` and fill in
 `BASE_HEDGE`- The base currency that will be used hedging against another currency for the final settlement in balance. Please using `,` separate different symbols. 
 
 `HEARTBEATRATE` - The special reporting rate for heartbeat, please set the range between [10000-999999]. It is recommended not to change this configuration. 
- 
+`BEARINGRATE` - The advance configuration for rating bits per internal notifications. [1400-5000] default its 1000.
+
 `PROFIT_SUM` - Consider to be the trigger when the profit percentage reached to a profitable threshold. This is the profit that consider taken all other cost off during the trading process. The lower the number the high chance the profit can be realised. 
 
 `LIMITED_EXCHANGES` - You can limit the list of exchanges for trading purposes. It is recommended to have at least two exchange names mentioned from the is configuration to allow fair trade exchange mechanism. 
