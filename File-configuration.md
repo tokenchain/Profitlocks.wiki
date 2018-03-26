@@ -25,7 +25,7 @@ Please create an empty file and rename into `application.properties` and fill in
 
 `HEARTBEATRATE` - The special reporting rate for heartbeat, please set the range between [10000-999999]. It is recommended not to change this configuration. 
 
-`BEARINGRATE` - The advance configuration for rating bits per internal notifications. [1400-5000] default its 1000.
+`BEARINGRATE` - The advance configuration for rating bits per internal notifications. [500-5000] default its 500.
 
 `PROFIT_SUM` - Consider to be the trigger when the profit percentage reached to a profitable threshold. This is the profit that consider taken all other cost off during the trading process. The lower the number the high chance the profit can be realised. 
 
