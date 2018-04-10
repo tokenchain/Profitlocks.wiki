@@ -6,3 +6,4 @@
 |3012        | Error from registration of the bot to the main net |
 |3022        | Log server issue |
 |3023        | Test case issue |
+|3026        | The trade size is too small or not enough |
