@@ -35,3 +35,10 @@ Please create an empty file and rename into `application.properties` and fill in
  
  The database connection schema to your trading data db (optional)
  `DB_POSTGRES=`
+
+The special communication protocol for faster and secured connections. We are now support multiple connection conventions.
+* 0=localhost only (this is applied by default configurations)
+* 1=localtunnel.me (free to getting the connection done but its not too reliable)
+* 2=ngork (please login the website ngork to get authtoken and please also add key NGORKTOKEN as the configurations
+
+PROTOCAL=0
